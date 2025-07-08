@@ -1,12 +1,12 @@
 Bienvenidos a la página de mi proyecto de aula
 
-## Proyecto MISW4101-202414-Grupo041
+## Proyecto TaskStudent
 ### Integrantes
 
 |NOMBRE                   |ROL SCRUM                    |
 |-------------------------|-------------------------------|
 |Ronald Carrascal Carreazo|Scrum Master   |
-|Calletana López Baleta   |Deveoper     |
+|Calletana López Baleta   |Developer     |
 
 
 ### Feedback semana 5
